@@ -38,7 +38,7 @@ Welcome to the Smart-3D- wiki!
 * And validate Middle gain is '-3' on 'All-Around' Sound Enhancer
 * And validate Treble gain is '5' on 'All-Around' Sound Enhancer
 * When I press 'Tinnitus Manager' on 'All-Around' Sound Enhancer
-*     And I press Nature sounds button 'Calming Waves' on 'All-Around' Tinnitus Manager
+* And I press Nature sounds button 'Calming Waves' on 'All-Around' Tinnitus Manager
 * And I press Nature sounds button 'Breaking Waves' on 'All-Around' Tinnitus Manager
 * When I press the exit button on 'All-Around' Sound Enhancer
 * And I swipe 'left' to 'Hear in Noise' program from current program
