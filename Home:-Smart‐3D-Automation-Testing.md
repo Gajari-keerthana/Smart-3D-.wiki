@@ -1,5 +1,5 @@
 Welcome to the Smart-3D- wiki!
-       Smart-3d App works on the hearing instrument. Smart-3d App is for mobile application. In this scenario, I worked on Automation testing on the app. Here are few scenario's:-
+                              Smart-3d App works on the hearing instrument. Smart-3d App is for mobile application. In this scenario, I worked on Automation testing on the app. Here are few scenario's:-
  @Smart3D @Android @iOS
 ***
 
